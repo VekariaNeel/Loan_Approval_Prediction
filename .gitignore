@@ -9,9 +9,8 @@ __pycache__/
 # Virtual environment
 loan/
 
-# Data and output
+# Data
 *.csv
-*.png
 
 # VS Code
 .vscode/
